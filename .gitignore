@@ -1,0 +1,4 @@
+backend/eduerp-backend/target/
+*.log
+.env
+.DS_Store
